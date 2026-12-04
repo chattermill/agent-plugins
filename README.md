@@ -5,9 +5,16 @@ This plugin connects your AI agent to your Chattermill workspace. One install gi
 - **The Chattermill MCP server** at `https://app.chattermill.com/mcp`. It has tools for feedback, themes, observations, metrics, NPS drivers and dashboards. You sign in with your Chattermill account, and the agent sees only the projects your account can see.
 - **The `chattermill-best-practices` skill.** It shows the agent how to find theme and segment IDs before filtering, how to build filters the tools accept, and how to link back to the same view in the Chattermill app.
 
-The same repo installs in Claude Code, Claude desktop and Cowork, Cursor, Codex, GitHub Copilot CLI and Gemini CLI. Install it once per agent. If you also add the MCP server to that agent by hand, remove the manual entry, or you'll end up with two copies and two sign-ins.
+The same repo installs in Claude Code, Claude desktop and Cowork, ChatGPT, Cursor, Codex, GitHub Copilot CLI and Gemini CLI. Install it once per agent. If you also add the MCP server to that agent by hand, remove the manual entry, or you'll end up with two copies and two sign-ins.
 
 ## Install
+
+Chattermill is listed in two plugin directories:
+
+- **Claude:** [Chattermill in the Claude plugin directory](https://claude.ai/customize/plugins/id/f8c427b4-415b-4512-b052-bb75db8443b8%40anthropic-plugin-directory?via=directory), for Claude Code, Cowork and the Claude apps.
+- **ChatGPT:** [Chattermill in ChatGPT plugins](https://chatgpt.com/plugins/plugin_asdk_app_69b68494bb7c8191b63833394c527d52).
+
+Open the link and click Install. For other agents, or to install from this repo, follow the steps below.
 
 ### Claude Code
 
@@ -20,7 +27,11 @@ Then run `/mcp`, pick `plugin:chattermill:chattermill` and sign in.
 
 ### Claude desktop and Cowork
 
-Add `chattermill/agent-plugins` as a plugin marketplace in settings, then install `chattermill`.
+Install Chattermill from the [Claude plugin directory](https://claude.ai/customize/plugins/id/f8c427b4-415b-4512-b052-bb75db8443b8%40anthropic-plugin-directory?via=directory). You can also add `chattermill/agent-plugins` as a plugin marketplace in settings, then install `chattermill`.
+
+### ChatGPT
+
+Install Chattermill from [ChatGPT plugins](https://chatgpt.com/plugins/plugin_asdk_app_69b68494bb7c8191b63833394c527d52), then sign in with your Chattermill account when ChatGPT asks.
 
 ### Cursor
 
